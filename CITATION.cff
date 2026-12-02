@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: "If you use PyGTide or this open-data package, please cite the associated article (Chen and Lohmann, 2026, JAMES; preferred citation) and the archived dataset. PyGTide v1.0 is the model code used in that article."
+title: "PyGTide open data and source code for global M2 tide simulations"
+type: dataset
+authors:
+  - family-names: Chen
+    given-names: Y.
+doi: 10.5281/zenodo.19691372
+date-released: "2026-04-22"
+version: "1.0.0"
+license: "MIT AND CC-BY-4.0"
+keywords:
+  - PyGTide
+  - barotropic tides
+  - M2 tide
+  - self-attraction and loading
+  - global tide model
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Chen
+      given-names: Y.
+    - family-names: Lohmann
+      given-names: G.
+  title: "PyGTide: Effects of horizontal resolution and Antarctic ice-shelf cavity geometry on global M2 tide accuracy"
+  journal: "Journal of Advances in Modeling Earth Systems"
+  volume: "18"
+  start: "e2026MS006017"
+  year: 2026
+  doi: 10.1029/2026MS006017
+references:
+  - type: dataset
+    authors:
+      - family-names: Chen
+        given-names: Y.
+    title: "PyGTide open data and source code for global M2 tide simulations"
+    publisher:
+      name: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.19691372
+  - type: article
+    authors:
+      - family-names: Wang
+        given-names: H.
+      - family-names: Xiang
+        given-names: L.
+      - family-names: Jia
+        given-names: L.
+      - family-names: Jiang
+        given-names: L.
+      - family-names: Wang
+        given-names: Z.
+      - family-names: Hu
+        given-names: B.
+      - family-names: Gao
+        given-names: P.
+    title: "Load Love numbers and Green's functions for elastic Earth models PREM, iasp91, ak135, and modified models with refined crustal structure from Crust 2.0"
+    journal: "Computers & Geosciences"
+    volume: "49"
+    start: 190
+    end: 199
+    year: 2012
+    doi: 10.1016/j.cageo.2012.06.022
+  - type: software
+    authors:
+      - family-names: Sutterley
+        given-names: T. C.
+      - family-names: Velicogna
+        given-names: I.
+      - family-names: Mohajerani
+        given-names: Y.
+      - family-names: Lecomte
+        given-names: H.
+    title: "gravity-toolkit"
+    version: "1.2.5"
+    year: 2025
+    doi: 10.5281/zenodo.17342903

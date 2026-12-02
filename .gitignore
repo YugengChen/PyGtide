@@ -1,0 +1,9 @@
+# Large input and diagnostic files: download from https://doi.org/10.5281/zenodo.19691372
+mesh/
+bathymetry/
+drag/
+diagnostics/
+output/
+*.nc
+__pycache__/
+*.pyc

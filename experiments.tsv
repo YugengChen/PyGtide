@@ -1,0 +1,8 @@
+experiment_id	resolution	resolution_denominator	dt_s	nodes_used	mesh_file	bathymetry_file	drag_file	open_ocean_bathymetry	antarctic_cavity_source	notes
+RB_6	1/6 deg	6	30	4	mesh/mesh_1_6deg.nc	bathymetry/bath_RB_6.nc	drag/drag_RB_6.nc	RTopo-2.0.4	BedMachine Antarctica V04.1	RB resolution hierarchy
+RB_12	1/12 deg	12	30	8	mesh/mesh_1_12deg.nc	bathymetry/bath_RB_12.nc	drag/drag_RB_12.nc	RTopo-2.0.4	BedMachine Antarctica V04.1	RB resolution hierarchy
+RB_30	1/30 deg	30	5	22	mesh/mesh_1_30deg.nc	bathymetry/bath_RB_30.nc	drag/drag_RB_30.nc	RTopo-2.0.4	BedMachine Antarctica V04.1	RB resolution hierarchy
+RB_60	1/60 deg	60	2	45	mesh/mesh_1_60deg.nc	bathymetry/bath_RB_60.nc	drag/drag_RB_60.nc	RTopo-2.0.4	BedMachine Antarctica V04.1	RB resolution hierarchy
+RR_30	1/30 deg	30	5	22	mesh/mesh_1_30deg.nc	bathymetry/bath_RR_30.nc	drag/drag_RR_30.nc	RTopo-2.0.4	RTopo-2.0.4	Antarctic-cavity source sensitivity
+GB_30	1/30 deg	30	5	22	mesh/mesh_1_30deg.nc	bathymetry/bath_GB_30.nc	drag/drag_GB_30.nc	GEBCO 2025	BedMachine Antarctica V04.1	Open-ocean bathymetry source sensitivity
+GR_30	1/30 deg	30	5	22	mesh/mesh_1_30deg.nc	bathymetry/bath_GR_30.nc	drag/drag_GR_30.nc	GEBCO 2025	RTopo-2.0.4	Combined open-ocean and cavity source sensitivity

@@ -1,0 +1,18 @@
+name: pygtide-open-data
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - "numpy<2"
+  - pandas
+  - scipy
+  - xarray
+  - netcdf4
+  - cftime
+  - numba
+  - mpi4py
+  - astropy
+  - pyshtools
+  - hdf5
+  - libnetcdf
+  - pip
